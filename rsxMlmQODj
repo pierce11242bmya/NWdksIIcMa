@@ -1,0 +1,20 @@
+import random
+
+# Generate a random number between 1 and 10
+random_number = random.randint(1, 10)
+
+# Create a list of random names
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+random_name = random.choice(names)
+
+# Generate a random floating point number
+random_float = random.uniform(1.0, 10.0)
+
+# Create a dictionary with random key-value pairs
+random_dict = {random_name: random_number, 'random_float': random_float}
+
+# Print out the random results
+print("Random number:", random_number)
+print("Random name:", random_name)
+print("Random float:", random_float)
+print("Random dictionary:", random_dict)
